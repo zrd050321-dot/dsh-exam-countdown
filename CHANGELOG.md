@@ -12,11 +12,11 @@
 
 ## 0.1.1
 
-- 新增「每年自动」模式:按考研惯例(12 月第 3 个周六 08:30 – 次日 17:00)每年自动推算,无需手动改日期;编辑器可切换固定日期模式,想设哪天设哪天。
-- 显示位置改为输入框卡片右下角外侧、底边与卡片平齐(经 createPortal 挂到 document.body,遵循宿主对 composer 覆盖层的定位要求)。
-- Add a yearly-auto mode (third Saturday of December, 08:30 through next-day 17:00, recomputed every year) alongside the fixed-date mode; the pill now floats just outside the composer card's bottom-right corner, bottom-aligned with it, portaled to document.body per the host's overlay rules.
+- 新增年度自动模式(按 12 月第 3 个周六的惯例自动推算;0.1.2 中已移除,改为纯自定义日期,想设哪天设哪天)。
+- 显示位置改为悬浮于界面右下角(经 createPortal 挂到 document.body,遵循宿主对覆盖层的定位要求)。
+- Add a yearly-auto mode (third Saturday of December, recomputed every year; removed in 0.1.2 in favor of fully custom dates); the pill now floats at the interface's bottom-right corner, portaled to document.body per the host's overlay rules.
 
 ## 0.1.0
 
-- 首个版本:输入框停靠区倒计时胶囊,内联编辑器,localStorage 配置。
+- 首个版本:右下角倒计时胶囊,内联编辑器,localStorage 配置。
 - First release: composer-dock countdown pill, inline editor, localStorage config.
