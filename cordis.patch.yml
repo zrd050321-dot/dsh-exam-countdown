@@ -1,0 +1,9 @@
+# dsh bundle layer: mount the dsh-exam-countdown server plugin (dsh/index.js
+# via the package root export). The plugin itself provides nothing on the
+# host side — the whole widget lives in the browser half (dsh/client.js,
+# loaded through the package.json `dsh.client` manifest) — but the insert row
+# is what makes the installed package a mounted plugin so the client bundle
+# ships with it.
+- insert:
+    - id: exam-countdown
+      name: dsh-exam-countdown
